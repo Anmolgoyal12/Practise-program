@@ -1,0 +1,36 @@
+/* to take input from user*/
+
+                  Example 1
+ Input: 2
+ Output: Number is 2
+ 
+                  Example  2
+ Input: 4
+ Output: Number is 4
+ 
+ 
+
+          
+// standard input -output 
+#include<stdio.h>   
+#include<conio.h>
+
+int main()
+{
+
+int n; //variable declartion
+
+//to clear the screen
+clrscr();
+
+// to display mesage
+printf("Enter a number: ");
+scanf("%d",&n);
+
+// to display number from user.
+printf("Number is %d",n);
+
+getch();
+return 0;
+}
+
